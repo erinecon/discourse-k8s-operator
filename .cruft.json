@@ -1,5 +1,5 @@
 {
-  "template": "/home/erin.conley@canonical.com/platform-engineering-documentation-files",
+  "template": "https://github.com/canonical/platform-engineering-documentation-files",
   "commit": "f4c86fd5b74559a6f52e6bb42410ceeec69ede3c",
   "checkout": "f4c86fd5b74559a6f52e6bb42410ceeec69ede3c",
   "context": {
@@ -31,7 +31,7 @@
         "docs/_templates/*",
         "docs/release-notes/*"
       ],
-      "_template": "/home/erin.conley@canonical.com/platform-engineering-documentation-files",
+      "_template": "https://github.com/canonical/platform-engineering-documentation-files",
       "_commit": "f4c86fd5b74559a6f52e6bb42410ceeec69ede3c"
     }
   },
