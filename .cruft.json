@@ -1,0 +1,39 @@
+{
+  "template": "/home/erin.conley@canonical.com/platform-engineering-documentation-files",
+  "commit": "f4c86fd5b74559a6f52e6bb42410ceeec69ede3c",
+  "checkout": "f4c86fd5b74559a6f52e6bb42410ceeec69ede3c",
+  "context": {
+    "cookiecutter": {
+      "project_name": "Discourse charm",
+      "author": "Canonical Ltd.",
+      "product_page": "charmhub.io/discourse-k8s",
+      "discourse": "https://discourse.charmhub.io",
+      "mattermost": "",
+      "matrix": "https://matrix.to/#/#charmhub-charmdev:ubuntu.com",
+      "github_url": "https://github.com/canonical/discourse-k8s-operator",
+      "repo_default_branch": "main",
+      "repo_folder": "/docs/",
+      "display_contributors": "False",
+      "license_name": "",
+      "license_url": "",
+      "ogp_site_name": "Discourse charm",
+      "ogp_image": "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg",
+      "html_favicon": "",
+      "product_tag": "",
+      "sequential_nav": "",
+      "source_edit_link": "https://github.com/canonical/discourse-k8s-operator",
+      "slug": "juju/docs/discourse-k8s-charm",
+      "llms_txt_description": "",
+      "manpages_url": "",
+      "disable_feedback_button": "False",
+      "_copy_without_render": [
+        ".github/*",
+        "docs/_templates/*",
+        "docs/release-notes/*"
+      ],
+      "_template": "/home/erin.conley@canonical.com/platform-engineering-documentation-files",
+      "_commit": "f4c86fd5b74559a6f52e6bb42410ceeec69ede3c"
+    }
+  },
+  "directory": null
+}
